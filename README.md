@@ -9,6 +9,8 @@ Zmiany w tej wersji:
 - układ partycji z OTA (`partitions.csv`: app0/app1 po 0x1C0000, SPIFFS 0x70000), więc aktualizacje przez panel WWW działają;
 - firmware budowane z bibliotekami sieciowymi big-buffer (powiększone okno odbioru TCP) z forka kamilsss655 — FLAC 889 kbit/s gra bez zacięcia; biblioteki podmieniane w rdzeniu ESP32 przed kompilacją, nie ma ich w tym repo.
 
+Pliki binarne (zdjęcia, biblioteki .a, skompresowane pliki www .gz) nie są w repo — panel WWW w formie źródłowej jest w `data/www/` bez .gz, a gotowe firmware z panelem jest w Release.
+
 Kod powstał przy pomocy AI (Muse); testy na sprzęcie i decyzje projektowe: FlyLokietek.
 
 ---
